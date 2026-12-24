@@ -3,134 +3,310 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vera | Portfolio</title>
+  <title>Vera Guo | Software & Backend Engineer</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-[#FEFCE8] text-black font-sans antialiased">
+<body class="bg-white text-black font-sans antialiased">
 
   <!-- Navbar -->
-  <header class="bg-white border-b-2 border-black px-6 md:px-10 py-4 flex justify-between items-center sticky top-0 z-50">
-    <a href="#" class="font-black text-lg tracking-tight">&lt;&gt; Vera</a>
-    <nav class="hidden md:flex gap-6 text-sm font-semibold">
-      <a href="#about" class="hover:underline underline-offset-4">About</a>
-      <a href="#projects" class="hover:underline underline-offset-4">Projects</a>
-      <a href="#skills" class="hover:underline underline-offset-4">Skills</a>
-      <a href="#contact" class="hover:underline underline-offset-4">Contact</a>
+  <header class="bg-white border-b-2 border-[#FDE047] px-6 md:px-12 py-4 flex justify-between items-center sticky top-0 z-50">
+    <a href="#" class="font-bold text-lg tracking-tight flex items-center gap-1.5">
+      <span class="text-[#EAB308]">&lt;&gt;</span> Vera Guo
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium text-gray-800">
+      <a href="#about" class="hover:text-[#CA8A04] transition">About</a>
+      <a href="#education" class="hover:text-[#CA8A04] transition">Education</a>
+      <a href="#projects" class="hover:text-[#CA8A04] transition">Projects</a>
+      <a href="#experience" class="hover:text-[#CA8A04] transition">Experience</a>
+      <a href="#skills" class="hover:text-[#CA8A04] transition">Skills</a>
+      <a href="#activities" class="hover:text-[#CA8A04] transition">Activities</a>
+      <a href="#contact" class="hover:text-[#CA8A04] transition">Contact</a>
     </nav>
-    <a href="#contact" class="bg-[#FDE047] border-2 border-black px-4 py-1.5 rounded-md font-bold text-sm shadow-[3px_3px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-[1px_1px_0px_0px_#000] transition">
+    <a href="#contact" class="bg-[#FDE047] border-2 border-black px-4 py-1.5 rounded-md font-bold text-sm shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-none transition">
       Get In Touch
     </a>
   </header>
 
-  <!-- Hero / About Section -->
-  <section id="about" class="max-w-5xl mx-auto px-6 py-20 text-center">
-    <div class="inline-block bg-[#FDE047] border-2 border-black px-4 py-1 rounded-full text-sm font-bold mb-6 shadow-[2px_2px_0px_0px_#000]">
-      👋 Hi, I'm Vera
-    </div>
-    <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6">
-      Software & Systems Developer
+  <!-- Hero Section -->
+  <section class="max-w-5xl mx-auto px-6 py-24 md:py-32">
+    <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-3">
+      Hi, I'm <span class="text-[#EAB308]">Vera Guo</span>
     </h1>
-    <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-8">
-      เขียนแนะนำตัวสั้นๆ เช่น กำลังโฟกัสเรื่องอะไร ชอบสร้างระบบแบบไหน และกำลังมองหาโอกาสทำงานในตำแหน่งอะไร
+    <h2 class="text-xl md:text-2xl text-gray-700 font-medium mb-5">
+      Software & Backend Systems Engineer
+    </h2>
+    <p class="text-base md:text-lg text-gray-600 max-w-2xl leading-relaxed mb-8">
+      Master of Science in Computer Science graduate specializing in Rust backend development, concurrency, PostgreSQL, and observability. I focus on building reliable, high-performance systems from first principles—combining analytical rigor with clean, well-tested code.
     </p>
-    <div class="flex justify-center gap-4">
-      <a href="#projects" class="bg-[#FDE047] border-2 border-black px-6 py-3 rounded-lg font-bold shadow-[4px_4px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-[2px_2px_0px_0px_#000] transition">
-        View Projects
+    <div class="flex flex-wrap gap-4 mb-8">
+      <a href="#projects" class="bg-[#FDE047] border-2 border-black px-6 py-2.5 rounded-md font-bold text-sm shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-none transition">
+        View My Work
       </a>
-      <a href="https://github.com/varidaguo" target="_blank" class="bg-white border-2 border-black px-6 py-3 rounded-lg font-bold shadow-[4px_4px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-[2px_2px_0px_0px_#000] transition">
-        GitHub
+      <a href="#contact" class="bg-white border-2 border-black px-6 py-2.5 rounded-md font-bold text-sm shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-none transition">
+        Contact Me
       </a>
+    </div>
+    <!-- Social Icons -->
+    <div class="flex gap-5 text-gray-800">
+      <a href="https://github.com/varidaguo" target="_blank" class="hover:text-[#EAB308] transition" title="GitHub">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/varidaguo/" target="_blank" class="hover:text-[#EAB308] transition" title="LinkedIn">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </a>
+      <a href="mailto:varida.yu16@gmail.com" class="hover:text-[#EAB308] transition" title="Email">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="bg-[#FEFCE8] py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="w-28 h-28 mx-auto mb-6 rounded-full border-4 border-[#FDE047] overflow-hidden bg-white shadow-sm flex items-center justify-center">
+        <!-- ใส่รูปจริงได้ที่ images/profile.jpg แล้วเอาคอมเมนต์ออก -->
+        <!-- <img src="images/profile.jpg" alt="Vera Guo" class="w-full h-full object-cover" /> -->
+        <span class="text-xs text-gray-400">profile.jpg</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2 mb-6">About Me</h2>
+      <p class="text-gray-700 leading-relaxed">
+        I hold a Master of Science in Computer Science (Information Systems and Applications) from National Tsing Hua University and a Bachelor's degree from Chulalongkorn University, with prior experience in financial analysis and business development. Currently based in Jersey City, NJ, I focus on building backend APIs, concurrent systems in Rust, containerized deployments, and reliable data workflows.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="bg-white py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Education</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 shadow-sm">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">🎓</span>
+            <div>
+              <h3 class="text-lg font-bold">Master of Science in Computer Science</h3>
+              <p class="text-sm text-gray-700 mt-1">National Tsing Hua University</p>
+              <p class="text-sm text-gray-500 mt-3">📍 Hsinchu, Taiwan</p>
+              <p class="text-sm text-gray-600 mt-1">Graduated: January 2025</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 shadow-sm">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">🎓</span>
+            <div>
+              <h3 class="text-lg font-bold">Bachelor of Science in Economics</h3>
+              <p class="text-sm text-gray-700 mt-1">Chulalongkorn University</p>
+              <p class="text-sm text-gray-500 mt-3">📍 Bangkok, Thailand</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Featured Projects Section -->
-  <section id="projects" class="max-w-6xl mx-auto px-6 py-16">
-    <div class="text-center mb-12">
-      <h2 class="text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Featured Projects</h2>
-      <p class="mt-4 text-gray-700">Here are some of my recent projects that showcase my technical skills and problem-solving abilities.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-      <!-- Card 1 -->
-      <div class="bg-white border-2 border-black rounded-xl p-5 shadow-[4px_4px_0px_0px_#000] flex flex-col">
-        <div class="bg-yellow-100 rounded-lg h-44 mb-4 overflow-hidden border border-gray-300 flex items-center justify-center">
-          <span class="text-sm text-gray-500">images/project1.png</span>
-        </div>
-        <h3 class="text-xl font-bold">Project Name 1</h3>
-        <p class="text-sm text-gray-600 mt-1 mb-3">คำอธิบายสั้นๆ 1-2 บรรทัด</p>
-        <p class="text-sm text-gray-700 mb-4 flex-grow">
-          รายละเอียดเชิงเทคนิค เช่น ระบบนี้แก้ปัญหาอะไร ใช้สถาปัตยกรรมหรือเทคนิคอะไรบ้าง
-        </p>
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Rust</span>
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Tokio</span>
-        </div>
-        <div class="flex gap-3">
-          <a href="#" target="_blank" class="border-2 border-black bg-white px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Code</a>
-          <a href="#" target="_blank" class="border-2 border-black bg-[#FDE047] px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Live Demo</a>
-        </div>
+  <section id="projects" class="bg-[#FEFCE8] py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Featured Projects</h2>
+        <p class="mt-4 text-gray-700">Here are some of my completed projects that showcase my technical skills and problem-solving abilities.</p>
       </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-      <!-- Card 2 -->
-      <div class="bg-white border-2 border-black rounded-xl p-5 shadow-[4px_4px_0px_0px_#000] flex flex-col">
-        <div class="bg-blue-100 rounded-lg h-44 mb-4 overflow-hidden border border-gray-300 flex items-center justify-center">
-          <span class="text-sm text-gray-500">images/project2.png</span>
+        <!-- Project 1: mgrep -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 flex flex-col">
+          <div class="bg-yellow-50 rounded-lg h-44 mb-5 overflow-hidden border border-yellow-200 flex items-center justify-center">
+            <span class="text-sm text-gray-400">images/mgrep.png</span>
+          </div>
+          <h3 class="text-xl font-bold">mgrep</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">A fast command-line text search utility built in Rust.</p>
+          <p class="text-sm text-gray-700 mb-5 flex-grow">
+            Implemented CLI argument parsing, file I/O, case-insensitive search logic, and clean error handling using Rust's standard library and automated unit tests.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Rust</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">CLI</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Unit Testing</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://github.com/varidaguo/mgrep" target="_blank" class="border-2 border-black bg-white px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-none transition">
+              Code
+            </a>
+          </div>
         </div>
-        <h3 class="text-xl font-bold">Project Name 2</h3>
-        <p class="text-sm text-gray-600 mt-1 mb-3">คำอธิบายสั้นๆ 1-2 บรรทัด</p>
-        <p class="text-sm text-gray-700 mb-4 flex-grow">
-          รายละเอียดเชิงเทคนิค เช่น ฟีเจอร์หลักๆ และเครื่องมือที่เลือกใช้
-        </p>
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Next.js</span>
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">TypeScript</span>
+
+        <!-- Project 2: pseudo-review-detection -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 flex flex-col">
+          <div class="bg-blue-50 rounded-lg h-44 mb-5 overflow-hidden border border-blue-200 flex items-center justify-center">
+            <span class="text-sm text-gray-400">images/pseudo-review.png</span>
+          </div>
+          <h3 class="text-xl font-bold">Pseudo-Review Detection</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">NLP pipeline for detecting entertainment-focused pseudo-reviews.</p>
+          <p class="text-sm text-gray-700 mb-5 flex-grow">
+            Designed a pipeline utilizing review-level uniqueness and product-level surprise scores to identify non-informative, entertainment-oriented reviews from product review datasets.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Python</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">NLP</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Jupyter Notebook</span>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://github.com/varidaguo/pseudo-review-detection" target="_blank" class="border-2 border-black bg-white px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 hover:shadow-none transition">
+              Code
+            </a>
+          </div>
         </div>
-        <div class="flex gap-3">
-          <a href="#" target="_blank" class="border-2 border-black bg-white px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Code</a>
-          <a href="#" target="_blank" class="border-2 border-black bg-[#FDE047] px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Live Demo</a>
-        </div>
+
       </div>
-
-      <!-- Card 3 -->
-      <div class="bg-white border-2 border-black rounded-xl p-5 shadow-[4px_4px_0px_0px_#000] flex flex-col">
-        <div class="bg-green-100 rounded-lg h-44 mb-4 overflow-hidden border border-gray-300 flex items-center justify-center">
-          <span class="text-sm text-gray-500">images/project3.png</span>
-        </div>
-        <h3 class="text-xl font-bold">Project Name 3</h3>
-        <p class="text-sm text-gray-600 mt-1 mb-3">คำอธิบายสั้นๆ 1-2 บรรทัด</p>
-        <p class="text-sm text-gray-700 mb-4 flex-grow">
-          รายละเอียดเชิงเทคนิค เช่น ผลลัพธ์ที่ได้ หรือสิ่งที่ได้เรียนรู้จากโปรเจกต์นี้
-        </p>
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Python</span>
-          <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">SQL</span>
-        </div>
-        <div class="flex gap-3">
-          <a href="#" target="_blank" class="border-2 border-black bg-white px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Code</a>
-          <a href="#" target="_blank" class="border-2 border-black bg-[#FDE047] px-4 py-1.5 rounded-md text-sm font-bold shadow-[2px_2px_0px_0px_#000] hover:translate-y-0.5 transition">Demo Video</a>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="max-w-4xl mx-auto px-6 py-16 text-center">
-    <h2 class="text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2 mb-10">Skills</h2>
-    <div class="flex flex-wrap justify-center gap-3">
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">Rust</span>
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">Python</span>
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">SQL</span>
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">Linux</span>
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">Docker</span>
-      <span class="bg-white border-2 border-black px-4 py-2 rounded-lg font-bold shadow-[3px_3px_0px_0px_#000]">Git</span>
+  <!-- Professional Experience Section -->
+  <section id="experience" class="bg-white py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Professional Experience</h2>
+      </div>
+      <div class="bg-white border-2 border-[#FDE047] rounded-xl p-8 space-y-6">
+        <div>
+          <h3 class="text-lg font-bold">Business Development Specialist</h3>
+          <p class="text-sm text-gray-600">TSUBI MANAGEMENT CONSULTANT • Taipei, Taiwan</p>
+        </div>
+        <hr class="border-gray-100" />
+        <div>
+          <h3 class="text-lg font-bold">Accounts Payable Analyst</h3>
+          <p class="text-sm text-gray-600">ExxonMobil • Bangkok, Thailand</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section (Block 1–5) -->
+  <section id="skills" class="bg-[#FEFCE8] py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Technical Skills</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Box 1: Languages -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6">
+          <div class="text-[#EAB308] text-2xl font-bold mb-2">&lt;&gt;</div>
+          <h3 class="text-lg font-bold mb-4">Programming Languages</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Rust</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">SQL</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Python</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Bash</span>
+          </div>
+        </div>
+        <!-- Box 2: Backend & Frameworks -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6">
+          <div class="text-[#EAB308] text-2xl font-bold mb-2">🌐</div>
+          <h3 class="text-lg font-bold mb-4">Backend & Frameworks</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Axum</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Tokio (Async)</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Tower</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Serde</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">SQLx</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">REST APIs</span>
+          </div>
+        </div>
+        <!-- Box 3: Database, Testing & Security -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6">
+          <div class="text-[#EAB308] text-2xl font-bold mb-2">🗄️</div>
+          <h3 class="text-lg font-bold mb-4">Database & Security</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">PostgreSQL</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Data Modeling</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">JWT / RBAC</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Argon2</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Integration Testing</span>
+          </div>
+        </div>
+        <!-- Box 4: DevOps & Observability -->
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6">
+          <div class="text-[#EAB308] text-2xl font-bold mb-2">⚙️</div>
+          <h3 class="text-lg font-bold mb-4">DevOps & Observability</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Docker</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Docker Compose</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">GitHub Actions</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Linux</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Git</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Prometheus</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">Grafana</span>
+            <span class="bg-[#FDE047] border border-black rounded-full px-3 py-0.5 text-xs font-semibold">OpenTelemetry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extracurricular Activities Section -->
+  <section id="activities" class="bg-white py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2">Extracurricular Activities</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 shadow-sm">
+          <div class="text-[#EAB308] text-2xl mb-2">🏅</div>
+          <h3 class="text-lg font-bold">Volunteer Teacher</h3>
+          <p class="text-sm text-gray-500 mb-3">Saturday School • Bangkok, Thailand</p>
+          <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1.5">
+            <li>Designed interactive learning activities and taught Saturday classes for students.</li>
+          </ul>
+        </div>
+        <div class="bg-white border-2 border-[#FDE047] rounded-xl p-6 shadow-sm">
+          <div class="text-[#EAB308] text-2xl mb-2">🏅</div>
+          <h3 class="text-lg font-bold">Fundraising Coordinator</h3>
+          <p class="text-sm text-gray-500 mb-3">University Student Council • Chulalongkorn University</p>
+          <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1.5">
+            <li>Secured sponsorships and funding from external organizations to support university-wide student activities and initiatives.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="max-w-3xl mx-auto px-6 py-16 text-center">
-    <div class="bg-white border-2 border-black rounded-2xl p-8 md:p-12 shadow-[6px_6px_0px_0px_#000]">
-      <h2 class="text-3xl font-black mb-4">Get In Touch</h2>
-      <p class="text-gray-700 mb-6">Feel free to reach out for collaborations or job opportunities.</p>
-      <a href="mailto:your.email@example.com" class="inline-block bg
+  <section id="contact" class="bg-[#FEFCE8] py-20 px-6">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-black inline-block border-b-4 border-[#FDE047] pb-2 mb-4">Get In Touch</h2>
+      <p class="text-gray-600 mb-10">I'm always interested in new opportunities and exciting projects. Let's connect!</p>
+
+      <div class="bg-white border-2 border-[#FDE047] rounded-xl p-8 text-left shadow-sm">
+        <h3 class="text-xl font-bold mb-1">Contact Information</h3>
+        <p class="text-sm text-gray-500 mb-6">Feel free to reach out through any of these channels</p>
+        <div class="space-y-3 text-sm text-gray-800 mb-6">
+          <p class="flex items-center gap-2"><span>✉️</span> varida.yu16@gmail.com</p>
+          <p class="flex items-center gap-2"><span>📞</span> +1 (551) 3238672</p>
+          <p class="flex items-center gap-2"><span>📍</span> Jersey City, NJ, USA</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="mailto:varida.yu16@gmail.com" class="bg-[#FDE047] border-2 border-black py-2 rounded-md text-sm font-bold text-center hover:opacity-90 transition">
+            Email Me
+          </a>
+          <a href="https://www.linkedin.com/in/varidaguo/" target="_blank" class="bg-white border-2 border-black py-2 rounded-md text-sm font-bold text-center hover:bg-gray-50 transition">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t-2 border-[#FDE047] bg-white px-6 md:px-12 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-gray-600">
+    <div><span class="text-[#EAB308] font-bold">&lt;&gt;</span> © 2026 Vera Guo.</div>
+    <div class="flex gap-4 text-gray-800">
+      <a href="https://github.com/varidaguo" target="_blank" class="hover:text-[#EAB308]">GitHub</a>
+      <a href="https://www.linkedin.com/in/varidaguo/" target="_blank" class="hover:text-[#EAB308]">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
